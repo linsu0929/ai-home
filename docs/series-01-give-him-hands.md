@@ -58,7 +58,7 @@ CC 搬进云服务器（24小时在线）
 
 ## 第二步：安装 Node.js 和 CC
 
-去 **nodejs.org** 下载 LTS 版本（左边绿色按钮），一路"下一步"。然后在 PowerShell 输：
+去 **nodejs.org** 下载 LTS 版本（左边绿色按钮，截至 2026-08 推荐 Node 22.x），一路"下一步"。然后在 PowerShell 输：
 
 ```
 npm install -g @anthropic-ai/claude-code
